@@ -2,6 +2,8 @@
 
 A remote sensing semantic segmentation project built on [SpikingJelly](https://github.com/fangwei123456/spikingjelly), powered by **Spiking Neural Networks (SNNs)**. The model follows a hierarchical spiking convolutional encoder, a spiking Transformer bottleneck, and an ANN decoder — taking **RGB and DSM (Digital Surface Model) bimodal** inputs. It supports the ISPRS Potsdam / Vaihingen datasets for 6-class land-cover segmentation.
 
+Publish the code paper after its release
+
 > **中文文档请见 [README_zh.md](README_zh.md)** (Chinese documentation: [README_zh.md](README_zh.md))
 
 ## Highlights
